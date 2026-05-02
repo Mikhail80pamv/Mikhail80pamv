@@ -1,6 +1,6 @@
 ### Hi there, I'm Mikhail! 👋
 
-**Junior Python Developer (Backend / Telegram Bots)**
+**Python Developer (Backend / Telegram Bots)**
 
 📍 Ukraine
 
@@ -38,6 +38,6 @@ Here are some of the projects I've built to practice and showcase my skills:
 
 ### 📫 How to reach me
 
-*   **Djinni:** [ссылка на ваш профиль Djinni]
-*   **LinkedIn:** [ссылка, если есть]
-*   **Email:** [ваша почта]
+*   **Djinni:** https://djinni.co/q/15e613bb4d/
+*   **LinkedIn:** www.linkedin.com/in/михаил-помазан-0243b98a
+*   **Email:** largus777@gmail.com
